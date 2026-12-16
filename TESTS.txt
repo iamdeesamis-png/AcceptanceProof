@@ -1,0 +1,26 @@
+test_all_22_manifest_paths_present (test_acceptanceproof.AcceptanceProofTests.test_all_22_manifest_paths_present) ... ok
+test_audit_chain_redacts_and_verifies (test_acceptanceproof.AcceptanceProofTests.test_audit_chain_redacts_and_verifies) ... ok
+test_audit_tamper_rejected (test_acceptanceproof.AcceptanceProofTests.test_audit_tamper_rejected) ... ok
+test_bundle_tamper_rejected (test_acceptanceproof.AcceptanceProofTests.test_bundle_tamper_rejected) ... ok
+test_errata_does_not_hide_unrelated_board_errors (test_acceptanceproof.AcceptanceProofTests.test_errata_does_not_hide_unrelated_board_errors) ... ok
+test_errata_reconciliation_requires_verified_source (test_acceptanceproof.AcceptanceProofTests.test_errata_reconciliation_requires_verified_source) ... ok
+test_failed_criterion_forces_fail (test_acceptanceproof.AcceptanceProofTests.test_failed_criterion_forces_fail) ... ok
+test_fresh_evidence_accepted (test_acceptanceproof.AcceptanceProofTests.test_fresh_evidence_accepted) ... ok
+test_hash_fuzz_bundle_mutations_rejected (test_acceptanceproof.AcceptanceProofTests.test_hash_fuzz_bundle_mutations_rejected) ... ok
+test_live_end_to_end_acceptance (test_acceptanceproof.AcceptanceProofTests.test_live_end_to_end_acceptance) ... ok
+test_live_path_blocks_and_lists_approvals (test_acceptanceproof.AcceptanceProofTests.test_live_path_blocks_and_lists_approvals) ... ok
+test_missing_repo_manifest_fails (test_acceptanceproof.AcceptanceProofTests.test_missing_repo_manifest_fails) ... ok
+test_missing_repo_or_test_fails_acceptance_criteria (test_acceptanceproof.AcceptanceProofTests.test_missing_repo_or_test_fails_acceptance_criteria) ... ok
+test_non_elevating_verdict_chain_passes (test_acceptanceproof.AcceptanceProofTests.test_non_elevating_verdict_chain_passes) ... ok
+test_stale_evidence_rejected (test_acceptanceproof.AcceptanceProofTests.test_stale_evidence_rejected) ... ok
+test_synthetic_allow_is_decision_record_only (test_acceptanceproof.AcceptanceProofTests.test_synthetic_allow_is_decision_record_only) ... ok
+test_synthetic_record_digest_stable (test_acceptanceproof.AcceptanceProofTests.test_synthetic_record_digest_stable) ... ok
+test_tampered_errata_fails_reconciliation (test_acceptanceproof.AcceptanceProofTests.test_tampered_errata_fails_reconciliation) ... ok
+test_test_report_parser_accepts_success (test_acceptanceproof.AcceptanceProofTests.test_test_report_parser_accepts_success) ... ok
+test_test_report_parser_rejects_failure (test_acceptanceproof.AcceptanceProofTests.test_test_report_parser_rejects_failure) ... ok
+test_verdict_elevation_rejected (test_acceptanceproof.AcceptanceProofTests.test_verdict_elevation_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.903s
+
+OK

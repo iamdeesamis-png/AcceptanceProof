@@ -1,0 +1,328 @@
+{
+  "schema": "AcceptanceCriteriaRegistry/1",
+  "repositories": [
+    {
+      "repository": "GateProof",
+      "criteria": [
+        {
+          "id": "GateProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "GateProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "TransportProof",
+      "criteria": [
+        {
+          "id": "TransportProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "TransportProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "ApkProof",
+      "criteria": [
+        {
+          "id": "ApkProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "ApkProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "CommsProof",
+      "criteria": [
+        {
+          "id": "CommsProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "CommsProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "IdentityProof",
+      "criteria": [
+        {
+          "id": "IdentityProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "IdentityProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "SignProof",
+      "criteria": [
+        {
+          "id": "SignProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "SignProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "DependencyProof",
+      "criteria": [
+        {
+          "id": "DependencyProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "DependencyProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "BuildProof",
+      "criteria": [
+        {
+          "id": "BuildProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "BuildProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "ReleaseGateProof",
+      "criteria": [
+        {
+          "id": "ReleaseGateProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "ReleaseGateProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "ArtifactBindingProof",
+      "criteria": [
+        {
+          "id": "ArtifactBindingProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "ArtifactBindingProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "AttestationProof",
+      "criteria": [
+        {
+          "id": "AttestationProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "AttestationProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "TransparencyProof",
+      "criteria": [
+        {
+          "id": "TransparencyProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "TransparencyProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "RoundTable",
+      "criteria": [
+        {
+          "id": "RoundTable.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "RoundTable.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "PluginProof",
+      "criteria": [
+        {
+          "id": "PluginProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "PluginProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "PolicyProof",
+      "criteria": [
+        {
+          "id": "PolicyProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "PolicyProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "AuthorityProof",
+      "criteria": [
+        {
+          "id": "AuthorityProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "AuthorityProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "ExecutionProof",
+      "criteria": [
+        {
+          "id": "ExecutionProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "ExecutionProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "BoundaryProof",
+      "criteria": [
+        {
+          "id": "BoundaryProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "BoundaryProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "TrustAnchorProof",
+      "criteria": [
+        {
+          "id": "TrustAnchorProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "TrustAnchorProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "WitnessProof",
+      "criteria": [
+        {
+          "id": "WitnessProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "WitnessProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "ContinuityProof",
+      "criteria": [
+        {
+          "id": "ContinuityProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "ContinuityProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    },
+    {
+      "repository": "RecoveryProof",
+      "criteria": [
+        {
+          "id": "RecoveryProof.manifest",
+          "description": "Manifest present and every listed file digest verifies"
+        },
+        {
+          "id": "RecoveryProof.tests",
+          "description": "TESTS.txt records a completed passing unittest suite"
+        }
+      ]
+    }
+  ],
+  "system_criteria": [
+    {
+      "id": "system.board-chain"
+    },
+    {
+      "id": "system.errata-reconciliation"
+    },
+    {
+      "id": "system.digest-continuity"
+    },
+    {
+      "id": "system.decision-continuity"
+    },
+    {
+      "id": "system.temporal-continuity"
+    },
+    {
+      "id": "system.synthetic-allow"
+    },
+    {
+      "id": "system.live-fail-closed"
+    },
+    {
+      "id": "system.live-log-preservation"
+    }
+  ],
+  "governance_gaps": [
+    "production-identity",
+    "authority-approvals",
+    "trust-anchors",
+    "independent-witnesses",
+    "authenticated-attestation",
+    "transparency-log",
+    "signer-binding",
+    "dependency-policy",
+    "execution-boundary"
+  ]
+}
